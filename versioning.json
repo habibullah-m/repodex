@@ -1,0 +1,30 @@
+{
+  "repositoryName": "RepoDex",
+  "repositoryDescription": "Sources for Inkstone",
+  "sources": [
+    {
+      "id": "atsumaru",
+      "name": "Atsumaru",
+      "version": "1.1.0",
+      "medium": "both",
+      "website": "https://atsu.moe",
+      "description": "Atsumaru manga, manhwa, manhua and web novels",
+      "capabilities": [
+        "browse",
+        "search",
+        "details",
+        "chapters",
+        "reader",
+        "genres"
+      ],
+      "language": "en",
+      "contentRating": "safe",
+      "hosts": [
+        "atsu.moe",
+        "cdn.atsu.moe"
+      ],
+      "sha256": "b0e3c67c97a85791cf06317b899e2fe8dd2b0291f013e09f31475f8f02a785b9",
+      "iconUrl": "https://atsu.moe/favicon/apple-touch-icon.png"
+    }
+  ]
+}
